@@ -1,0 +1,10 @@
+2026-03-05 14:51:30,237 - __main__ - INFO - Aplicación iniciada
+2026-03-05 14:52:03,352 - __main__ - INFO - Intentando conectar a: https://jira.tid.es
+2026-03-05 14:52:03,353 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 14:52:04,188 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 14:52:04,192 - __main__ - INFO - Conexión exitosa
+2026-03-05 14:52:28,814 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 14:52:28,928 - __main__ - INFO - Procesando Scope (1.1)
+2026-03-05 14:52:28,928 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 14:52:29,473 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 14:52:35,850 - __main__ - INFO - HTML guardado en: C:/Users/JMARTIN/Downloads/iOS2601200.html

@@ -1,0 +1,36 @@
+2026-03-05 15:19:42,286 - __main__ - INFO - Aplicación iniciada
+2026-03-05 15:19:45,039 - __main__ - INFO - Intentando conectar a: https://jira.tid.es
+2026-03-05 15:19:45,039 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 15:19:45,693 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 15:19:45,698 - __main__ - INFO - Conexión exitosa
+2026-03-05 15:20:24,744 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:20:24,744 - html_utils - INFO - Cargando plantilla HTML: C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\sample_template.html
+2026-03-05 15:20:24,744 - html_utils - INFO - HTML cargado, longitud: 3493 caracteres
+2026-03-05 15:20:24,762 - html_utils - INFO - Total de tablas encontradas: 3
+2026-03-05 15:20:24,762 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:20:24,762 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:20:24,762 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:20:24,762 - __main__ - INFO - Procesando Known Issues Current (1.5) con JQL: project in ("GOMOBILE","GO") AND affectedVersion i...
+2026-03-05 15:20:24,762 - jira_client - INFO - Contando por severidad
+2026-03-05 15:20:24,762 - jira_client - INFO - Ejecutando JQL: project in ("GOMOBILE","GO") AND affectedVersion in ("26.01.200") and affectedVersion not in version...
+2026-03-05 15:20:25,577 - jira_client - INFO - Se encontraron 0 issues
+2026-03-05 15:20:25,579 - jira_client - INFO - Severidades encontradas: {}
+2026-03-05 15:20:25,579 - __main__ - INFO - Current severity: []
+2026-03-05 15:20:25,581 - __main__ - INFO - Procesando Known Issues Legacy (1.5) con JQL: project in ("GOMOBILE","GO") AND affectedVersion i...
+2026-03-05 15:20:25,581 - jira_client - INFO - Contando por severidad
+2026-03-05 15:20:25,581 - jira_client - INFO - Ejecutando JQL: project in ("GOMOBILE","GO") AND affectedVersion in ("26.01.200") and affectedVersion not in version...
+2026-03-05 15:20:26,366 - jira_client - INFO - Se encontraron 0 issues
+2026-03-05 15:20:26,366 - jira_client - INFO - Severidades encontradas: {}
+2026-03-05 15:20:26,369 - __main__ - INFO - Legacy severity: []
+2026-03-05 15:20:26,369 - html_utils - INFO - Buscando tabla con id='known-issues-summary'
+2026-03-05 15:20:26,369 - html_utils - INFO - Tabla 'known-issues-summary' encontrada. Reemplazando contenido con 0 filas
+2026-03-05 15:20:26,369 - html_utils - INFO - Tabla 'known-issues-summary' actualizada con 0 filas
+2026-03-05 15:20:26,369 - __main__ - INFO - Agregando issues actuales a tabla 3.1
+2026-03-05 15:20:26,370 - jira_client - INFO - Ejecutando JQL: project in ("GOMOBILE","GO") AND affectedVersion in ("26.01.200") and affectedVersion not in version...
+2026-03-05 15:20:27,199 - jira_client - INFO - Se encontraron 0 issues
+2026-03-05 15:20:27,212 - __main__ - INFO - Agregando issues legacy a tabla 3.1
+2026-03-05 15:20:27,212 - jira_client - INFO - Ejecutando JQL: project in ("GOMOBILE","GO") AND affectedVersion in ("26.01.200") and affectedVersion not in version...
+2026-03-05 15:20:27,950 - jira_client - INFO - Se encontraron 0 issues
+2026-03-05 15:20:37,757 - __main__ - INFO - HTML guardado en: C:/Users/JMARTIN/Downloads/iOS2601200d.html
+2026-03-05 15:20:37,759 - __main__ - INFO - TXT guardado en: C:/Users/JMARTIN/Downloads/iOS2601200d_data.txt
+2026-03-05 15:20:37,771 - __main__ - INFO - HTML mostrado en preview

@@ -1,0 +1,24 @@
+2026-03-05 15:07:23,684 - __main__ - INFO - Aplicación iniciada
+2026-03-05 15:07:51,484 - __main__ - INFO - Intentando conectar a: https://jira.tid.es
+2026-03-05 15:07:51,485 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 15:07:52,098 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 15:07:52,101 - __main__ - INFO - Conexión exitosa
+2026-03-05 15:08:04,593 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:08:04,594 - html_utils - INFO - Cargando plantilla HTML: C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\sample_template.html
+2026-03-05 15:08:04,597 - html_utils - INFO - HTML cargado, longitud: 4136 caracteres
+2026-03-05 15:08:04,603 - html_utils - INFO - Total de tablas encontradas: 4
+2026-03-05 15:08:04,604 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:08:04,604 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:08:04,604 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:08:04,605 - html_utils - INFO - Tabla 4: id='None'
+2026-03-05 15:08:04,605 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 15:08:04,606 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 15:08:05,119 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 15:08:05,123 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 15:08:05,124 - __main__ - INFO - Primer issue de scope: {'key': 'GVPBRA-9895', 'summary': '26.01.100 [ GO IOS ] Journey QR Code on IOS', 'status': 'DELIVERED', 'assignee': 'RAUL MERINO PEREZ', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'Bug', 'affectedVersions': '26.01.100'}
+2026-03-05 15:08:05,125 - html_utils - INFO - Buscando tabla con id='scope-table'
+2026-03-05 15:08:05,125 - html_utils - WARNING - Tabla con id='scope-table' NO encontrada en el HTML
+2026-03-05 15:08:05,126 - html_utils - INFO - Tablas encontradas en HTML: []
+2026-03-05 15:08:25,822 - __main__ - INFO - HTML guardado en: C:/Users/JMARTIN/Downloads/iOS2601200a.html
+2026-03-05 15:08:25,823 - __main__ - INFO - TXT guardado en: C:/Users/JMARTIN/Downloads/iOS2601200a_data.txt
+2026-03-05 15:08:25,841 - __main__ - INFO - HTML mostrado en preview

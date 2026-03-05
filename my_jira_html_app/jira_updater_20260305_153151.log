@@ -1,0 +1,49 @@
+2026-03-05 15:31:51,450 - __main__ - INFO - Aplicación iniciada
+2026-03-05 15:31:56,942 - __main__ - INFO - Intentando conectar a: https://jira.tid.es
+2026-03-05 15:31:56,942 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 15:31:58,302 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 15:31:58,305 - __main__ - INFO - Conexión exitosa
+2026-03-05 15:32:48,687 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:32:48,687 - html_utils - INFO - Cargando plantilla HTML: C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\sample_template.html
+2026-03-05 15:32:48,696 - html_utils - INFO - HTML cargado, longitud: 3493 caracteres
+2026-03-05 15:32:48,708 - html_utils - INFO - Total de tablas encontradas: 3
+2026-03-05 15:32:48,708 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:32:48,708 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:32:48,708 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:32:48,708 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 15:32:48,708 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 15:32:49,564 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 15:32:49,564 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 15:32:49,564 - __main__ - INFO - Scope: issues ordenados por tipo (User Story, Task, Bug)
+2026-03-05 15:32:49,564 - __main__ - INFO - Primer issue de scope: {'key': 'GOSPECS-4099', 'summary': 'Android. iOS. [JEFE-1246] Include labeling on EPG ', 'status': 'Closed', 'assignee': 'UBALDO DAVID ESTEVEZ GARRIDO', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'User Story', 'affectedVersions': None}
+2026-03-05 15:32:49,564 - html_utils - INFO - Buscando tabla con id='scope-table'
+2026-03-05 15:32:49,564 - html_utils - INFO - Tabla 'scope-table' encontrada. Reemplazando contenido con 13 filas
+2026-03-05 15:32:49,564 - html_utils - INFO - Tabla 'scope-table' actualizada con 13 filas
+2026-03-05 15:32:49,564 - __main__ - INFO - Procesando Known Issues Current (1.5) con JQL: project in ("GOMOBILE","GO") AND affectedVersion i...
+2026-03-05 15:32:49,564 - jira_client - INFO - Contando por severidad
+2026-03-05 15:32:49,564 - jira_client - INFO - Ejecutando JQL: project in ("GOMOBILE","GO") AND affectedVersion in ("26.01.200") and affectedVersion not in version...
+2026-03-05 15:32:50,670 - jira_client - INFO - Se encontraron 0 issues
+2026-03-05 15:32:50,674 - jira_client - INFO - Severidades encontradas: {}
+2026-03-05 15:32:50,676 - __main__ - INFO - Current severity: []
+2026-03-05 15:32:50,677 - __main__ - INFO - Procesando Known Issues Legacy (1.5) con JQL: project in (GOMOBILE, "GO") AND ((affectedVersion ...
+2026-03-05 15:32:50,678 - jira_client - INFO - Contando por severidad
+2026-03-05 15:32:50,678 - jira_client - INFO - Ejecutando JQL: project in (GOMOBILE, "GO") AND ((affectedVersion in versionmatch("25.1[0].*") OR affectedVersion in...
+2026-03-05 15:32:52,119 - jira_client - INFO - Se encontraron 26 issues
+2026-03-05 15:32:52,119 - jira_client - INFO - Severidades encontradas: {'Critical': 1, 'Major': 1, 'Minor': 24}
+2026-03-05 15:32:52,119 - __main__ - INFO - Legacy severity: [{'severity': 'Critical', 'count': 1}, {'severity': 'Major', 'count': 1}, {'severity': 'Minor', 'count': 24}]
+2026-03-05 15:32:52,119 - html_utils - INFO - Buscando tabla con id='known-issues-summary'
+2026-03-05 15:32:52,119 - html_utils - INFO - Tabla 'known-issues-summary' encontrada. Reemplazando contenido con 3 filas
+2026-03-05 15:32:52,119 - html_utils - INFO - Tabla 'known-issues-summary' actualizada con 3 filas
+2026-03-05 15:32:52,119 - __main__ - INFO - Agregando issues actuales a tabla 3.1
+2026-03-05 15:32:52,132 - jira_client - INFO - Ejecutando JQL: project in ("GOMOBILE","GO") AND affectedVersion in ("26.01.200") and affectedVersion not in version...
+2026-03-05 15:32:53,033 - jira_client - INFO - Se encontraron 0 issues
+2026-03-05 15:32:53,035 - __main__ - INFO - Agregando issues legacy a tabla 3.1
+2026-03-05 15:32:53,035 - jira_client - INFO - Ejecutando JQL: project in (GOMOBILE, "GO") AND ((affectedVersion in versionmatch("25.1[0].*") OR affectedVersion in...
+2026-03-05 15:32:54,296 - jira_client - INFO - Se encontraron 26 issues
+2026-03-05 15:32:54,300 - __main__ - INFO - Ordenados 26 issues por prioridad
+2026-03-05 15:32:54,302 - html_utils - INFO - Buscando tabla con id='detailed-issues'
+2026-03-05 15:32:54,304 - html_utils - INFO - Tabla 'detailed-issues' encontrada. Reemplazando contenido con 26 filas
+2026-03-05 15:32:54,312 - html_utils - INFO - Tabla 'detailed-issues' actualizada con 26 filas
+2026-03-05 15:33:13,032 - __main__ - INFO - HTML guardado en: C:/Users/JMARTIN/Downloads/iOS2601200e.html
+2026-03-05 15:33:13,034 - __main__ - INFO - TXT guardado en: C:/Users/JMARTIN/Downloads/iOS2601200e_data.txt
+2026-03-05 15:33:13,133 - __main__ - INFO - HTML mostrado en preview

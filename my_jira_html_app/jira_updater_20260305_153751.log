@@ -1,0 +1,66 @@
+2026-03-05 15:37:51,320 - __main__ - INFO - Aplicación iniciada
+2026-03-05 15:39:13,517 - __main__ - INFO - Intentando conectar a: https://jira.tid.es
+2026-03-05 15:39:13,517 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 15:39:14,315 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 15:39:14,331 - __main__ - INFO - Conexión exitosa
+2026-03-05 15:40:40,017 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:40:40,019 - html_utils - INFO - Cargando plantilla HTML: C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\sample_template.html
+2026-03-05 15:40:40,019 - html_utils - INFO - HTML cargado, longitud: 3493 caracteres
+2026-03-05 15:40:40,031 - html_utils - INFO - Total de tablas encontradas: 3
+2026-03-05 15:40:40,031 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:40:40,031 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:40:40,031 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:40:40,031 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 15:40:40,031 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 15:40:40,670 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 15:40:40,670 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 15:40:40,670 - __main__ - INFO - Scope: issues ordenados por tipo (User Story, Task, Bug)
+2026-03-05 15:40:40,670 - __main__ - INFO - Primer issue de scope: {'key': 'GOSPECS-4099', 'summary': 'Android. iOS. [JEFE-1246] Include labeling on EPG ', 'status': 'Closed', 'assignee': 'UBALDO DAVID ESTEVEZ GARRIDO', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'User Story', 'affectedVersions': None}
+2026-03-05 15:40:40,670 - __main__ - ERROR - Error al generar HTML: 'JiraClient' object has no attribute 'base_url'
+Traceback (most recent call last):
+  File "C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\main.py", line 227, in generate
+    replace_table_content(soup, "scope-table", scope_issues, ["issuetype", "key", "summary"], self.jira.base_url)
+                                                                                              ^^^^^^^^^^^^^^^^^^
+AttributeError: 'JiraClient' object has no attribute 'base_url'
+2026-03-05 15:40:59,842 - __main__ - INFO - Intentando conectar a: https://jira.tid.es
+2026-03-05 15:40:59,845 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 15:41:00,538 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 15:41:00,553 - __main__ - INFO - Conexión exitosa
+2026-03-05 15:41:03,805 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:41:03,805 - html_utils - INFO - Cargando plantilla HTML: C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\sample_template.html
+2026-03-05 15:41:03,805 - html_utils - INFO - HTML cargado, longitud: 3493 caracteres
+2026-03-05 15:41:03,824 - html_utils - INFO - Total de tablas encontradas: 3
+2026-03-05 15:41:03,826 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:41:03,826 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:41:03,826 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:41:03,826 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 15:41:03,826 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 15:41:04,617 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 15:41:04,617 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 15:41:04,617 - __main__ - INFO - Scope: issues ordenados por tipo (User Story, Task, Bug)
+2026-03-05 15:41:04,617 - __main__ - INFO - Primer issue de scope: {'key': 'GOSPECS-4099', 'summary': 'Android. iOS. [JEFE-1246] Include labeling on EPG ', 'status': 'Closed', 'assignee': 'UBALDO DAVID ESTEVEZ GARRIDO', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'User Story', 'affectedVersions': None}
+2026-03-05 15:41:04,617 - __main__ - ERROR - Error al generar HTML: 'JiraClient' object has no attribute 'base_url'
+Traceback (most recent call last):
+  File "C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\main.py", line 227, in generate
+    replace_table_content(soup, "scope-table", scope_issues, ["issuetype", "key", "summary"], self.jira.base_url)
+                                                                                              ^^^^^^^^^^^^^^^^^^
+AttributeError: 'JiraClient' object has no attribute 'base_url'
+2026-03-05 15:41:14,973 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:41:14,973 - html_utils - INFO - Cargando plantilla HTML: C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\sample_template.html
+2026-03-05 15:41:14,982 - html_utils - INFO - HTML cargado, longitud: 3493 caracteres
+2026-03-05 15:41:14,989 - html_utils - INFO - Total de tablas encontradas: 3
+2026-03-05 15:41:14,989 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:41:14,989 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:41:14,989 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:41:14,989 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 15:41:14,989 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 15:41:15,875 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 15:41:15,878 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 15:41:15,878 - __main__ - INFO - Scope: issues ordenados por tipo (User Story, Task, Bug)
+2026-03-05 15:41:15,878 - __main__ - INFO - Primer issue de scope: {'key': 'GOSPECS-4099', 'summary': 'Android. iOS. [JEFE-1246] Include labeling on EPG ', 'status': 'Closed', 'assignee': 'UBALDO DAVID ESTEVEZ GARRIDO', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'User Story', 'affectedVersions': None}
+2026-03-05 15:41:15,878 - __main__ - ERROR - Error al generar HTML: 'JiraClient' object has no attribute 'base_url'
+Traceback (most recent call last):
+  File "C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\main.py", line 227, in generate
+    replace_table_content(soup, "scope-table", scope_issues, ["issuetype", "key", "summary"], self.jira.base_url)
+                                                                                              ^^^^^^^^^^^^^^^^^^
+AttributeError: 'JiraClient' object has no attribute 'base_url'

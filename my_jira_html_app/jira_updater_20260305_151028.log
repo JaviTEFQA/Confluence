@@ -1,0 +1,57 @@
+2026-03-05 15:10:28,243 - __main__ - INFO - Aplicación iniciada
+2026-03-05 15:10:52,410 - __main__ - INFO - Intentando conectar a: https://jira.tid.es
+2026-03-05 15:10:52,410 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 15:10:53,044 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 15:10:53,049 - __main__ - INFO - Conexión exitosa
+2026-03-05 15:11:25,598 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:11:25,600 - html_utils - INFO - Cargando plantilla HTML: C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\sample_template.html
+2026-03-05 15:11:25,623 - html_utils - INFO - HTML cargado, longitud: 4136 caracteres
+2026-03-05 15:11:25,625 - html_utils - INFO - Total de tablas encontradas: 4
+2026-03-05 15:11:25,626 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:11:25,626 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:11:25,626 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:11:25,626 - html_utils - INFO - Tabla 4: id='None'
+2026-03-05 15:11:25,626 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 15:11:25,627 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 15:11:26,178 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 15:11:26,179 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 15:11:26,179 - __main__ - INFO - Primer issue de scope: {'key': 'GVPBRA-9895', 'summary': '26.01.100 [ GO IOS ] Journey QR Code on IOS', 'status': 'DELIVERED', 'assignee': 'RAUL MERINO PEREZ', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'Bug', 'affectedVersions': '26.01.100'}
+2026-03-05 15:11:26,180 - html_utils - INFO - Buscando tabla con id='scope-table'
+2026-03-05 15:11:26,180 - html_utils - INFO - Tabla 'scope-table' encontrada. Reemplazando contenido con 13 filas
+2026-03-05 15:11:26,181 - html_utils - INFO - Tabla 'scope-table' actualizada con 13 filas
+2026-03-05 15:11:38,631 - __main__ - INFO - HTML guardado en: C:/Users/JMARTIN/Downloads/iOS2601200b.html
+2026-03-05 15:11:38,632 - __main__ - INFO - TXT guardado en: C:/Users/JMARTIN/Downloads/iOS2601200b_data.txt
+2026-03-05 15:11:38,656 - __main__ - INFO - HTML mostrado en preview
+2026-03-05 15:12:31,261 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:12:31,261 - html_utils - INFO - Cargando plantilla HTML: C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\sample_template.html
+2026-03-05 15:12:31,262 - html_utils - INFO - HTML cargado, longitud: 4136 caracteres
+2026-03-05 15:12:31,265 - html_utils - INFO - Total de tablas encontradas: 4
+2026-03-05 15:12:31,266 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:12:31,266 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:12:31,266 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:12:31,266 - html_utils - INFO - Tabla 4: id='None'
+2026-03-05 15:12:31,267 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 15:12:31,267 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 15:12:31,848 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 15:12:31,851 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 15:12:31,851 - __main__ - INFO - Primer issue de scope: {'key': 'GVPBRA-9895', 'summary': '26.01.100 [ GO IOS ] Journey QR Code on IOS', 'status': 'DELIVERED', 'assignee': 'RAUL MERINO PEREZ', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'Bug', 'affectedVersions': '26.01.100'}
+2026-03-05 15:12:31,852 - html_utils - INFO - Buscando tabla con id='scope-table'
+2026-03-05 15:12:31,852 - html_utils - INFO - Tabla 'scope-table' encontrada. Reemplazando contenido con 13 filas
+2026-03-05 15:12:31,854 - html_utils - INFO - Tabla 'scope-table' actualizada con 13 filas
+2026-03-05 15:12:31,854 - __main__ - INFO - Procesando Known Issues Current (1.5) con JQL: project in ("GOMOBproject in ("GOMOBILE","GO") AND...
+2026-03-05 15:12:31,856 - jira_client - INFO - Contando por severidad
+2026-03-05 15:12:31,856 - jira_client - INFO - Ejecutando JQL: project in ("GOMOBproject in ("GOMOBILE","GO") AND affectedVersion in ("26.01.200") and affectedVers...
+2026-03-05 15:12:32,315 - jira_client - ERROR - Error en JQL: {"errorMessages":["Error in the JQL Query: Expecting ',' or ')' but got 'GOMOBILE'. (line 1, character 32)"],"errors":{}}
+2026-03-05 15:12:32,315 - jira_client - ERROR - Error en JQL: HTTP 400: {"errorMessages":["Error in the JQL Query: Expecting ',' or ')' but got 'GOMOBILE'. (line 1, character 32)"],"errors":{}}
+2026-03-05 15:12:32,315 - jira_client - ERROR - Error al contar por severidad: HTTP 400: {"errorMessages":["Error in the JQL Query: Expecting ',' or ')' but got 'GOMOBILE'. (line 1, character 32)"],"errors":{}}
+2026-03-05 15:12:32,316 - __main__ - ERROR - Error al generar HTML: HTTP 400: {"errorMessages":["Error in the JQL Query: Expecting ',' or ')' but got 'GOMOBILE'. (line 1, character 32)"],"errors":{}}
+Traceback (most recent call last):
+  File "C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\main.py", line 228, in generate
+    current_severity = self.jira.count_by_severity(current_jql)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\jira_client.py", line 111, in count_by_severity
+    issues = self.run_jql(jql, max_results=9999)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JMARTIN\Confluence\Confluence\my_jira_html_app\jira_client.py", line 82, in run_jql
+    raise Exception(f"HTTP {response.status_code}: {error_msg[:200]}")
+Exception: HTTP 400: {"errorMessages":["Error in the JQL Query: Expecting ',' or ')' but got 'GOMOBILE'. (line 1, character 32)"],"errors":{}}

@@ -1,0 +1,15 @@
+2026-03-05 14:54:42,349 - __main__ - INFO - Aplicación iniciada
+2026-03-05 14:55:28,264 - __main__ - INFO - Intentando conectar a: https://jira.tid.es/
+2026-03-05 14:55:28,265 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 14:55:28,852 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 14:55:28,854 - __main__ - INFO - Conexión exitosa
+2026-03-05 14:55:45,393 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 14:55:45,526 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 14:55:45,528 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 14:55:46,105 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 14:55:46,109 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 14:55:46,109 - __main__ - INFO - Primer issue de scope: {'key': 'GVPBRA-9895', 'summary': '26.01.100 [ GO IOS ] Journey QR Code on IOS', 'status': 'DELIVERED', 'assignee': 'RAUL MERINO PEREZ', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'Bug', 'affectedVersions': '26.01.100'}
+2026-03-05 14:55:46,109 - html_utils - INFO - Buscando tabla con id='scope-table'
+2026-03-05 14:55:46,114 - html_utils - WARNING - Tabla con id='scope-table' NO encontrada en el HTML
+2026-03-05 14:55:46,119 - html_utils - INFO - Tablas encontradas en HTML: []
+2026-03-05 14:55:52,806 - __main__ - INFO - HTML guardado en: C:/Users/JMARTIN/Downloads/iOS2601200b.html

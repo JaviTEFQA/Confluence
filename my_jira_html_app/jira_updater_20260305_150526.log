@@ -1,0 +1,28 @@
+2026-03-05 15:05:26,532 - __main__ - INFO - Aplicación iniciada
+2026-03-05 15:05:53,605 - __main__ - INFO - Intentando conectar a: https://jira.tid.es
+2026-03-05 15:05:53,606 - jira_client - INFO - Conectando a Jira: https://jira.tid.es
+2026-03-05 15:05:54,334 - jira_client - INFO - Conexión a Jira exitosa
+2026-03-05 15:05:54,338 - __main__ - INFO - Conexión exitosa
+2026-03-05 15:06:10,613 - __main__ - INFO - Iniciando generación de HTML
+2026-03-05 15:06:10,613 - html_utils - INFO - Cargando plantilla HTML: C:/Users/JMARTIN/Downloads/Confluence.html
+2026-03-05 15:06:10,617 - html_utils - INFO - HTML cargado, longitud: 393663 caracteres
+2026-03-05 15:06:10,734 - html_utils - INFO - Total de tablas encontradas: 8
+2026-03-05 15:06:10,736 - html_utils - INFO - Tabla 1: id='None'
+2026-03-05 15:06:10,736 - html_utils - INFO - Tabla 2: id='None'
+2026-03-05 15:06:10,736 - html_utils - INFO - Tabla 3: id='None'
+2026-03-05 15:06:10,736 - html_utils - INFO - Tabla 4: id='None'
+2026-03-05 15:06:10,736 - html_utils - INFO - Tabla 5: id='None'
+2026-03-05 15:06:10,736 - html_utils - INFO - Tabla 6: id='None'
+2026-03-05 15:06:10,737 - html_utils - INFO - Tabla 7: id='None'
+2026-03-05 15:06:10,738 - html_utils - INFO - Tabla 8: id='None'
+2026-03-05 15:06:10,738 - __main__ - INFO - Procesando Scope (1.1) con JQL: issuetype in (Bug, Task, "User Story") AND fixVers...
+2026-03-05 15:06:10,738 - jira_client - INFO - Ejecutando JQL: issuetype in (Bug, Task, "User Story") AND fixVersion = 26.01.200 AND component = "Mobile iOS"...
+2026-03-05 15:06:11,369 - jira_client - INFO - Se encontraron 13 issues
+2026-03-05 15:06:11,372 - __main__ - INFO - Scope: obtenidos 13 issues
+2026-03-05 15:06:11,373 - __main__ - INFO - Primer issue de scope: {'key': 'GVPBRA-9895', 'summary': '26.01.100 [ GO IOS ] Journey QR Code on IOS', 'status': 'DELIVERED', 'assignee': 'RAUL MERINO PEREZ', 'priority': 'Blocker', 'severity': 'Blocker', 'issuetype': 'Bug', 'affectedVersions': '26.01.100'}
+2026-03-05 15:06:11,374 - html_utils - INFO - Buscando tabla con id='scope-table'
+2026-03-05 15:06:11,383 - html_utils - WARNING - Tabla con id='scope-table' NO encontrada en el HTML
+2026-03-05 15:06:11,387 - html_utils - INFO - Tablas encontradas en HTML: []
+2026-03-05 15:06:17,768 - __main__ - INFO - HTML guardado en: C:/Users/JMARTIN/Downloads/iOS2601200d.html
+2026-03-05 15:06:17,768 - __main__ - INFO - TXT guardado en: C:/Users/JMARTIN/Downloads/iOS2601200d_data.txt
+2026-03-05 15:06:19,546 - __main__ - INFO - HTML mostrado en preview
