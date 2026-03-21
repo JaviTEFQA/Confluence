@@ -1,0 +1,23 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Node
+node_modules/
+
+# Editores
+.vscode/
+*.swp
+*~
+
+# Logs
+*.log
